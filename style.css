@@ -58,3 +58,7 @@ li {
   color: red;
   cursor: pointer;
 }
+
+li span:first-child {
+  cursor: pointer;
+}
